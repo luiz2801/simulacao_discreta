@@ -6,15 +6,15 @@
         "plataformas": 5,
         "tempo_total_simulacao": 3270,
         "tempo_espera_medio_por_etapa": {
-            "pistas_p_pouso": 414.9866666666667,
-            "pistas_g_pouso": 452.85185185185185,
+            "pistas_p_pouso": 424.82666666666665,
+            "pistas_g_pouso": 457.2962962962963,
             "plataformas_desembarque": 0.0,
-            "hangares": 3.1666666666666665,
-            "plataformas_embarque": 0.0,
-            "pistas_p_decolagem": 552.3466666666667,
-            "pistas_g_decolagem": 646.6666666666666
+            "hangares": 0.29411764705882354,
+            "plataformas_embarque": 0.09803921568627451,
+            "pistas_p_decolagem": 558.16,
+            "pistas_g_decolagem": 628.8888888888889
         },
-        "tempo_espera_medio_total_soma": 2070.0185185185187,
+        "tempo_espera_medio_total_soma": 2069.564008714597,
         "custo_adicional_usd": 0
     },
     "mais_uma_pista_p": {
@@ -24,15 +24,15 @@
         "plataformas": 5,
         "tempo_total_simulacao": 3270,
         "tempo_espera_medio_por_etapa": {
-            "pistas_p_pouso": 121.90666666666667,
-            "pistas_g_pouso": 432.85185185185185,
-            "plataformas_desembarque": 0.0,
-            "hangares": 75.8529411764706,
-            "plataformas_embarque": 0.0784313725490196,
-            "pistas_p_decolagem": 140.81333333333333,
-            "pistas_g_decolagem": 628.3703703703703
+            "pistas_p_pouso": 147.68,
+            "pistas_g_pouso": 457.2962962962963,
+            "plataformas_desembarque": 0.09803921568627451,
+            "hangares": 0.5882352941176471,
+            "plataformas_embarque": 0.09803921568627451,
+            "pistas_p_decolagem": 176.04,
+            "pistas_g_decolagem": 628.5185185185185
         },
-        "tempo_espera_medio_total_soma": 1399.8735947712419,
+        "tempo_espera_medio_total_soma": 1410.319128540305,
         "custo_adicional_usd": 500000
     },
     "mais_uma_pista_g": {
@@ -40,17 +40,17 @@
         "pistas_g": 2,
         "hangares": 3,
         "plataformas": 5,
-        "tempo_total_simulacao": 3023,
+        "tempo_total_simulacao": 3020,
         "tempo_espera_medio_por_etapa": {
-            "pistas_p_pouso": 413.14666666666665,
-            "pistas_g_pouso": 36.74074074074074,
+            "pistas_p_pouso": 424.16,
+            "pistas_g_pouso": 34.111111111111114,
             "plataformas_desembarque": 0.0,
-            "hangares": 5.833333333333333,
-            "plataformas_embarque": 0.0,
-            "pistas_p_decolagem": 553.8666666666667,
-            "pistas_g_decolagem": 28.62962962962963
+            "hangares": 1.0588235294117647,
+            "plataformas_embarque": 0.09803921568627451,
+            "pistas_p_decolagem": 558.6666666666666,
+            "pistas_g_decolagem": 36.851851851851855
         },
-        "tempo_espera_medio_total_soma": 1038.217037037037,
+        "tempo_espera_medio_total_soma": 1054.9464923747278,
         "custo_adicional_usd": 900000
     },
     "mais_um_hangar": {
@@ -60,15 +60,15 @@
         "plataformas": 5,
         "tempo_total_simulacao": 3270,
         "tempo_espera_medio_por_etapa": {
-            "pistas_p_pouso": 417.06666666666666,
+            "pistas_p_pouso": 424.82666666666665,
             "pistas_g_pouso": 457.2962962962963,
-            "plataformas_desembarque": 0.058823529411764705,
-            "hangares": 0.0392156862745098,
-            "plataformas_embarque": 0.0,
-            "pistas_p_decolagem": 551.56,
-            "pistas_g_decolagem": 640.0
+            "plataformas_desembarque": 0.0,
+            "hangares": 0.0,
+            "plataformas_embarque": 0.09803921568627451,
+            "pistas_p_decolagem": 558.16,
+            "pistas_g_decolagem": 630.0
         },
-        "tempo_espera_medio_total_soma": 2066.0210021786493,
+        "tempo_espera_medio_total_soma": 2070.3810021786494,
         "custo_adicional_usd": 100000
     },
     "mais_uma_plataforma": {
@@ -78,15 +78,15 @@
         "plataformas": 6,
         "tempo_total_simulacao": 3270,
         "tempo_espera_medio_por_etapa": {
-            "pistas_p_pouso": 414.9866666666667,
-            "pistas_g_pouso": 452.85185185185185,
+            "pistas_p_pouso": 424.82666666666665,
+            "pistas_g_pouso": 457.2962962962963,
             "plataformas_desembarque": 0.0,
-            "hangares": 3.1666666666666665,
+            "hangares": 0.29411764705882354,
             "plataformas_embarque": 0.0,
-            "pistas_p_decolagem": 552.3466666666667,
-            "pistas_g_decolagem": 646.6666666666666
+            "pistas_p_decolagem": 558.2933333333333,
+            "pistas_g_decolagem": 628.8888888888889
         },
-        "tempo_espera_medio_total_soma": 2070.0185185185187,
+        "tempo_espera_medio_total_soma": 2069.599302832244,
         "custo_adicional_usd": 350000
     }
 }
